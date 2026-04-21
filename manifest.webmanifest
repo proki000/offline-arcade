@@ -1,0 +1,25 @@
+{
+  "name": "Arcade Vault",
+  "short_name": "Arcade Vault",
+  "description": "Offline arcade with Snake, Chess, Checkers, Racing, Block Stacker, Pong, Breakout, and Minesweeper.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#08101b",
+  "theme_color": "#08101b",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

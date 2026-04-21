@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offline Arcade</title>
+  <meta name="theme-color" content="#08101b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Arcade Vault">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <aside class="sidebar">
+      <div class="brand-panel">
+        <div class="brand-chip">Offline</div>
+        <h1>Arcade Vault</h1>
+        <p>Ten local games, profile saves, customization, and no internet required.</p>
+      </div>
+      <nav class="nav-list" id="nav-list"></nav>
+      <section class="profile-summary panel" id="sidebar-profile"></section>
+      <section class="panel sidebar-tips" id="sidebar-tips"></section>
+    </aside>
+
+    <main class="main-shell">
+      <header class="topbar panel">
+        <div>
+          <p class="eyebrow">Advanced Offline Collection</p>
+          <h2 id="topbar-title">Arcade Hub</h2>
+        </div>
+        <div class="topbar-actions">
+          <button id="switch-profile-btn" class="ghost-button">Profiles</button>
+          <button id="quick-resume-btn" class="ghost-button">Quick Resume</button>
+        </div>
+      </header>
+
+      <section id="home-view" class="view active"></section>
+      <section id="stats-view" class="view hidden"></section>
+      <section id="achievements-view" class="view hidden"></section>
+      <section id="settings-view" class="view hidden"></section>
+
+      <section id="game-view" class="view hidden">
+        <div class="game-header panel">
+          <div>
+            <p class="eyebrow">Now Playing</p>
+            <h2 id="game-title">Game</h2>
+          </div>
+          <div class="game-header-actions">
+            <button id="pause-game-btn" class="ghost-button">Pause</button>
+            <button id="resume-game-btn" class="ghost-button hidden">Resume</button>
+            <button id="save-exit-btn" class="ghost-button">Save & Exit</button>
+            <button id="abandon-game-btn" class="ghost-button danger">Abandon</button>
+          </div>
+        </div>
+
+        <div class="game-layout">
+          <div class="panel playfield-panel">
+            <canvas id="game-canvas" width="960" height="640"></canvas>
+            <div id="game-dom" class="game-dom hidden"></div>
+            <div id="game-overlay" class="game-overlay hidden"></div>
+          </div>
+          <aside id="game-sidebar" class="panel game-sidebar"></aside>
+        </div>
+        <div id="touch-controls" class="touch-controls hidden"></div>
+      </section>
+    </main>
+  </div>
+
+  <div id="modal-layer" class="modal-layer"></div>
+  <div id="toast-layer" class="toast-layer"></div>
+
+  <script defer src="./js/core.js"></script>
+  <script defer src="./js/storage.js"></script>
+  <script defer src="./js/audio.js"></script>
+  <script defer src="./js/ui.js"></script>
+  <script defer src="./js/games/snake.js"></script>
+  <script defer src="./js/games/chess.js"></script>
+  <script defer src="./js/games/checkers.js"></script>
+  <script defer src="./js/games/racing.js"></script>
+  <script defer src="./js/games/blockstacker.js"></script>
+  <script defer src="./js/games/pong.js"></script>
+  <script defer src="./js/games/breakout.js"></script>
+  <script defer src="./js/games/minesweeper.js"></script>
+  <script defer src="./js/games/connectfour.js"></script>
+  <script defer src="./js/games/reversi.js"></script>
+  <script defer src="./js/tests.js"></script>
+  <script defer src="./js/app.js"></script>
+</body>
+</html>

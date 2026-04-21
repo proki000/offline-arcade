@@ -1,0 +1,5 @@
+dist/
+android-apk/build/
+android-apk/assets/
+android-apk/debug.keystore
+*.idsig
